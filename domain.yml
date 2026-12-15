@@ -1,0 +1,810 @@
+version: '3.1'
+intents:
+- greet
+- start_assessment
+- provide_value
+- affirm
+- deny
+- restart_assessment
+- goodbye
+- stop
+entities:
+- learner_id
+- numeric_value
+slots:
+  learner_id:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: learner_id
+  mathematics_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: mathematics_g7
+  integrated_science_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: integrated_science_g7
+  computer_studies_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: computer_studies_g7
+  pretechnical_studies_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: pretechnical_studies_g7
+  english_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: english_g7
+  kiswahili_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: kiswahili_g7
+  social_studies_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: social_studies_g7
+  creative_arts_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: creative_arts_g7
+  physical_education_sports_g7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: physical_education_sports_g7
+  mathematics_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: mathematics_g8
+  integrated_science_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: integrated_science_g8
+  computer_studies_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: computer_studies_g8
+  pretechnical_studies_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: pretechnical_studies_g8
+  english_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: english_g8
+  kiswahili_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: kiswahili_g8
+  social_studies_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: social_studies_g8
+  creative_arts_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: creative_arts_g8
+  physical_education_sports_g8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: physical_education_sports_g8
+  mathematics_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: mathematics_g9
+  integrated_science_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: integrated_science_g9
+  computer_studies_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: computer_studies_g9
+  pretechnical_studies_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: pretechnical_studies_g9
+  english_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: english_g9
+  kiswahili_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: kiswahili_g9
+  social_studies_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: social_studies_g9
+  creative_arts_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: creative_arts_g9
+  physical_education_sports_g9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: physical_education_sports_g9
+  q1:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q1
+  q2:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q2
+  q3:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q3
+  q4:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q4
+  q5:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q5
+  q6:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q6
+  q7:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q7
+  q8:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q8
+  q9:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q9
+  q10:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q10
+  q11:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q11
+  q12:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q12
+  q13:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q13
+  q14:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q14
+  q15:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q15
+  q16:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q16
+  q17:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q17
+  q18:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q18
+  q19:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q19
+  q20:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q20
+  q21:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q21
+  q22:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q22
+  q23:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q23
+  q24:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q24
+  q25:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q25
+  q26:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q26
+  q27:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q27
+  q28:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q28
+  q29:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q29
+  q30:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: from_text
+      conditions:
+      - active_loop: assessment_form
+        requested_slot: q30
+  realistic:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  investigative:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  artistic:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  social:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  enterprising:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  conventional:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  recommended_pathway:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+  recommended_track:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+  pathway_confidence:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  track_confidence:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  overall_confidence:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+  recommendation_explanation:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+  database_record_id:
+    type: float
+    influence_conversation: false
+    mappings:
+    - type: custom
+forms:
+  assessment_form:
+    required_slots:
+    - learner_id
+    - mathematics_g7
+    - integrated_science_g7
+    - computer_studies_g7
+    - pretechnical_studies_g7
+    - english_g7
+    - kiswahili_g7
+    - social_studies_g7
+    - creative_arts_g7
+    - physical_education_sports_g7
+    - mathematics_g8
+    - integrated_science_g8
+    - computer_studies_g8
+    - pretechnical_studies_g8
+    - english_g8
+    - kiswahili_g8
+    - social_studies_g8
+    - creative_arts_g8
+    - physical_education_sports_g8
+    - mathematics_g9
+    - integrated_science_g9
+    - computer_studies_g9
+    - pretechnical_studies_g9
+    - english_g9
+    - kiswahili_g9
+    - social_studies_g9
+    - creative_arts_g9
+    - physical_education_sports_g9
+    - q1
+    - q2
+    - q3
+    - q4
+    - q5
+    - q6
+    - q7
+    - q8
+    - q9
+    - q10
+    - q11
+    - q12
+    - q13
+    - q14
+    - q15
+    - q16
+    - q17
+    - q18
+    - q19
+    - q20
+    - q21
+    - q22
+    - q23
+    - q24
+    - q25
+    - q26
+    - q27
+    - q28
+    - q29
+    - q30
+responses:
+  utter_greet:
+  - text: 'Welcome to the Competency-Based Education Pathway Recommendation System.
+
+      I will collect the learner''s academic scores and administer a 30-item RIASEC interest questionnaire before recommending a pathway and track.'
+  utter_start_assessment:
+  - text: Let us begin the assessment. Academic scores must be between 0 and 100. For the RIASEC questionnaire, answer each statement using 1 to 5.
+  utter_assessment_complete:
+  - text: All required information has been collected. I am generating the recommendation.
+  utter_ask_restart:
+  - text: Would you like to assess another learner?
+  utter_assessment_cancelled:
+  - text: The assessment has been cancelled and the collected values have been cleared.
+  utter_goodbye:
+  - text: Thank you for using the pathway recommendation system. Goodbye.
+  utter_default:
+  - text: I did not understand that. Type 'start assessment' to begin or provide the requested value.
+  utter_invalid_score:
+  - text: Please enter a valid academic score between 0 and 100.
+  utter_invalid_likert:
+  - text: Please answer using a whole number from 1 to 5.
+  utter_invalid_learner_id:
+  - text: Enter a learner ID using letters, numbers, a hyphen, or an underscore, for example LRN001.
+  utter_ask_assessment_form_learner_id:
+  - text: Enter the learner ID, for example LRN001.
+  utter_ask_assessment_form_mathematics_g7:
+  - text: Enter the learner's Grade 7 Mathematics score (0-100).
+  utter_ask_assessment_form_integrated_science_g7:
+  - text: Enter the learner's Grade 7 Integrated Science score (0-100).
+  utter_ask_assessment_form_computer_studies_g7:
+  - text: Enter the learner's Grade 7 Computer Studies score (0-100).
+  utter_ask_assessment_form_pretechnical_studies_g7:
+  - text: Enter the learner's Grade 7 Pre-Technical Studies score (0-100).
+  utter_ask_assessment_form_english_g7:
+  - text: Enter the learner's Grade 7 English score (0-100).
+  utter_ask_assessment_form_kiswahili_g7:
+  - text: Enter the learner's Grade 7 Kiswahili score (0-100).
+  utter_ask_assessment_form_social_studies_g7:
+  - text: Enter the learner's Grade 7 Social Studies score (0-100).
+  utter_ask_assessment_form_creative_arts_g7:
+  - text: Enter the learner's Grade 7 Creative Arts score (0-100).
+  utter_ask_assessment_form_physical_education_sports_g7:
+  - text: Enter the learner's Grade 7 Physical Education and Sports score (0-100).
+  utter_ask_assessment_form_mathematics_g8:
+  - text: Enter the learner's Grade 8 Mathematics score (0-100).
+  utter_ask_assessment_form_integrated_science_g8:
+  - text: Enter the learner's Grade 8 Integrated Science score (0-100).
+  utter_ask_assessment_form_computer_studies_g8:
+  - text: Enter the learner's Grade 8 Computer Studies score (0-100).
+  utter_ask_assessment_form_pretechnical_studies_g8:
+  - text: Enter the learner's Grade 8 Pre-Technical Studies score (0-100).
+  utter_ask_assessment_form_english_g8:
+  - text: Enter the learner's Grade 8 English score (0-100).
+  utter_ask_assessment_form_kiswahili_g8:
+  - text: Enter the learner's Grade 8 Kiswahili score (0-100).
+  utter_ask_assessment_form_social_studies_g8:
+  - text: Enter the learner's Grade 8 Social Studies score (0-100).
+  utter_ask_assessment_form_creative_arts_g8:
+  - text: Enter the learner's Grade 8 Creative Arts score (0-100).
+  utter_ask_assessment_form_physical_education_sports_g8:
+  - text: Enter the learner's Grade 8 Physical Education and Sports score (0-100).
+  utter_ask_assessment_form_mathematics_g9:
+  - text: Enter the learner's Grade 9 Mathematics score (0-100).
+  utter_ask_assessment_form_integrated_science_g9:
+  - text: Enter the learner's Grade 9 Integrated Science score (0-100).
+  utter_ask_assessment_form_computer_studies_g9:
+  - text: Enter the learner's Grade 9 Computer Studies score (0-100).
+  utter_ask_assessment_form_pretechnical_studies_g9:
+  - text: Enter the learner's Grade 9 Pre-Technical Studies score (0-100).
+  utter_ask_assessment_form_english_g9:
+  - text: Enter the learner's Grade 9 English score (0-100).
+  utter_ask_assessment_form_kiswahili_g9:
+  - text: Enter the learner's Grade 9 Kiswahili score (0-100).
+  utter_ask_assessment_form_social_studies_g9:
+  - text: Enter the learner's Grade 9 Social Studies score (0-100).
+  utter_ask_assessment_form_creative_arts_g9:
+  - text: Enter the learner's Grade 9 Creative Arts score (0-100).
+  utter_ask_assessment_form_physical_education_sports_g9:
+  - text: Enter the learner's Grade 9 Physical Education and Sports score (0-100).
+  utter_ask_assessment_form_q1:
+  - text: 'RIASEC Question 1/30 (Realistic): I enjoy repairing machines, tools, or equipment.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q2:
+  - text: 'RIASEC Question 2/30 (Realistic): I enjoy building or assembling objects.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q3:
+  - text: 'RIASEC Question 3/30 (Realistic): I like practical activities that involve working with my hands.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q4:
+  - text: 'RIASEC Question 4/30 (Realistic): I enjoy outdoor or field-based activities.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q5:
+  - text: 'RIASEC Question 5/30 (Realistic): I am interested in operating machines or technical equipment.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q6:
+  - text: 'RIASEC Question 6/30 (Investigative): I enjoy solving mathematical or scientific problems.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q7:
+  - text: 'RIASEC Question 7/30 (Investigative): I like conducting experiments and finding out how things work.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q8:
+  - text: 'RIASEC Question 8/30 (Investigative): I enjoy analysing information before making a conclusion.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q9:
+  - text: 'RIASEC Question 9/30 (Investigative): I like researching unfamiliar topics.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q10:
+  - text: 'RIASEC Question 10/30 (Investigative): I enjoy using logic to solve difficult problems.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q11:
+  - text: 'RIASEC Question 11/30 (Artistic): I enjoy drawing, painting, designing, or creating visual art.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q12:
+  - text: 'RIASEC Question 12/30 (Artistic): I enjoy music, drama, dance, or creative performance.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q13:
+  - text: 'RIASEC Question 13/30 (Artistic): I like expressing my ideas through writing or storytelling.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q14:
+  - text: 'RIASEC Question 14/30 (Artistic): I enjoy developing original and imaginative ideas.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q15:
+  - text: 'RIASEC Question 15/30 (Artistic): I prefer activities that allow creativity and self-expression.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q16:
+  - text: 'RIASEC Question 16/30 (Social): I enjoy helping other people solve their problems.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q17:
+  - text: 'RIASEC Question 17/30 (Social): I like teaching, guiding, or explaining ideas to others.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q18:
+  - text: 'RIASEC Question 18/30 (Social): I enjoy working with people in groups.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q19:
+  - text: 'RIASEC Question 19/30 (Social): I am interested in caring for or supporting other people.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q20:
+  - text: 'RIASEC Question 20/30 (Social): I communicate easily and listen carefully to others.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q21:
+  - text: 'RIASEC Question 21/30 (Enterprising): I enjoy leading a team or organising group activities.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q22:
+  - text: 'RIASEC Question 22/30 (Enterprising): I like persuading people to support an idea.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q23:
+  - text: 'RIASEC Question 23/30 (Enterprising): I am interested in business and entrepreneurship.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q24:
+  - text: 'RIASEC Question 24/30 (Enterprising): I enjoy making decisions and taking responsibility.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q25:
+  - text: 'RIASEC Question 25/30 (Enterprising): I am comfortable speaking before a group.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q26:
+  - text: 'RIASEC Question 26/30 (Conventional): I enjoy organising records, files, or information.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q27:
+  - text: 'RIASEC Question 27/30 (Conventional): I like following clear procedures and instructions.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q28:
+  - text: 'RIASEC Question 28/30 (Conventional): I pay close attention to accuracy and detail.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q29:
+  - text: 'RIASEC Question 29/30 (Conventional): I enjoy working with numbers, tables, or structured data.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+  utter_ask_assessment_form_q30:
+  - text: 'RIASEC Question 30/30 (Conventional): I prefer tasks that are orderly and well planned.
+
+      1=Strongly Disagree, 2=Disagree, 3=Neutral, 4=Agree, 5=Strongly Agree'
+actions:
+- validate_assessment_form
+- action_generate_recommendation
+- action_reset_assessment
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: false
