@@ -1,0 +1,45 @@
+version: "3.1"
+
+stories:
+
+- story: Complete learner assessment
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: start_assessment
+    - action: utter_start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - active_loop: null
+    - action: utter_assessment_complete
+    - action: action_generate_recommendation
+    - action: utter_ask_restart
+
+- story: Assess another learner
+  steps:
+    - intent: restart_assessment
+    - action: action_reset_assessment
+    - action: utter_start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - active_loop: null
+    - action: utter_assessment_complete
+    - action: action_generate_recommendation
+    - action: utter_ask_restart
+
+- story: Exit after recommendation
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- story: Cancel assessment
+  steps:
+    - intent: start_assessment
+    - action: utter_start_assessment
+    - action: assessment_form
+    - active_loop: assessment_form
+    - intent: stop
+    - action: action_deactivate_loop
+    - active_loop: null
+    - action: action_reset_assessment
+    - action: utter_assessment_cancelled

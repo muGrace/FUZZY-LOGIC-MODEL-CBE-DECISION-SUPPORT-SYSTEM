@@ -1,0 +1,75 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - good morning
+    - good afternoon
+    - hey
+    - greetings
+
+- intent: start_assessment
+  examples: |
+    - start assessment
+    - begin assessment
+    - start
+    - assess learner
+    - recommend a pathway
+    - pathway recommendation
+    - begin learner assessment
+
+- intent: provide_value
+  examples: |
+    - 75
+    - 82
+    - 90
+    - 68
+    - 55
+    - 100
+    - 0
+    - LRN001
+    - Student001
+    - ABC123
+
+- intent: affirm
+  examples: |
+    - yes
+    - yeah
+    - continue
+    - proceed
+    - correct
+    - okay
+
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - not now
+    - cancel
+    - stop this
+
+- intent: restart_assessment
+  examples: |
+    - assess another learner
+    - restart assessment
+    - new assessment
+    - start over
+    - reset
+
+- intent: goodbye
+  examples: |
+    - goodbye
+    - bye
+    - see you
+    - thanks bye
+    - exit
+
+- intent: stop
+  examples: |
+    - stop
+    - quit
+    - cancel assessment
+    - end
