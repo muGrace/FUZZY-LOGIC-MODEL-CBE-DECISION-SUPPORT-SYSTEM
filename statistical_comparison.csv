@@ -1,0 +1,31 @@
+Baseline_Model,Metric,Baseline_Value,Proposed_Fuzzy_Value,Absolute_Difference,Relative_Change_Percentage
+APS-only Baseline,Recommendation_Coverage_Percentage,100.0,90.033333,-9.966667,-9.9667
+APS-only Baseline,Reliability_Percentage,41.433333,81.733333,40.3,97.2647
+APS-only Baseline,Complete_Recommendation_Percentage,100.0,89.033333,-10.966667,-10.9667
+APS-only Baseline,Explainability_Percentage,100.0,100.0,0.0,0.0
+APS-only Baseline,Mean_Confidence_Percentage,48.0197,65.2636,17.2439,35.9101
+APS-only Baseline,Recommendation_Stability_Percentage,99.783333,79.45,-20.333333,-20.3775
+APS-only Baseline,Rule_Utilization_Percentage,33.3333,14.147233,-19.186067,-57.5583
+APS-only Baseline,Processing_Time_Seconds,0.054687,0.159938,0.105251,192.4607
+APS-only Baseline,Response_Time_Milliseconds_Per_Profile,0.110358,0.300471,0.190113,172.2693
+APS-only Baseline,Peak_Memory_MB,0.179886,0.182437,0.002551,1.4181
+RIASEC-only Baseline,Recommendation_Coverage_Percentage,100.0,90.033333,-9.966667,-9.9667
+RIASEC-only Baseline,Reliability_Percentage,83.133333,81.733333,-1.4,-1.684
+RIASEC-only Baseline,Complete_Recommendation_Percentage,100.0,89.033333,-10.966667,-10.9667
+RIASEC-only Baseline,Explainability_Percentage,100.0,100.0,0.0,0.0
+RIASEC-only Baseline,Mean_Confidence_Percentage,58.435533,65.2636,6.828067,11.6848
+RIASEC-only Baseline,Recommendation_Stability_Percentage,99.883333,79.45,-20.433333,-20.4572
+RIASEC-only Baseline,Rule_Utilization_Percentage,16.6667,14.147233,-2.519467,-15.1168
+RIASEC-only Baseline,Processing_Time_Seconds,0.064948,0.159938,0.09499,146.2555
+RIASEC-only Baseline,Response_Time_Milliseconds_Per_Profile,0.136772,0.300471,0.163699,119.6875
+RIASEC-only Baseline,Peak_Memory_MB,0.179723,0.182437,0.002714,1.5101
+Crisp Rule-Based DSS,Recommendation_Coverage_Percentage,100.0,90.033333,-9.966667,-9.9667
+Crisp Rule-Based DSS,Reliability_Percentage,73.2,81.733333,8.533333,11.6576
+Crisp Rule-Based DSS,Complete_Recommendation_Percentage,100.0,89.033333,-10.966667,-10.9667
+Crisp Rule-Based DSS,Explainability_Percentage,100.0,100.0,0.0,0.0
+Crisp Rule-Based DSS,Mean_Confidence_Percentage,45.8696,65.2636,19.394,42.2807
+Crisp Rule-Based DSS,Recommendation_Stability_Percentage,95.766667,79.45,-16.316667,-17.0379
+Crisp Rule-Based DSS,Rule_Utilization_Percentage,20.644433,14.147233,-6.4972,-31.4719
+Crisp Rule-Based DSS,Processing_Time_Seconds,0.171504,0.159938,-0.011566,-6.7439
+Crisp Rule-Based DSS,Response_Time_Milliseconds_Per_Profile,0.331658,0.300471,-0.031187,-9.4034
+Crisp Rule-Based DSS,Peak_Memory_MB,0.182276,0.182437,0.000161,0.0883

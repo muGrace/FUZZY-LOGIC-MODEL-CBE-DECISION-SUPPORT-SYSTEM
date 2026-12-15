@@ -1,0 +1,4 @@
+Dataset,Profiles,Profile_Growth_Factor,Peak_Memory_Growth_Factor,Memory_To_Profile_Growth_Ratio
+dataset_100.csv,100,1.0,1.0,1.0
+dataset_500.csv,500,5.0,3.9885,0.7977
+dataset_1000.csv,1000,2.0,1.9352,0.9676

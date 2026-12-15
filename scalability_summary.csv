@@ -1,0 +1,4 @@
+Dataset,Profiles,Repetitions,Mean_Processing_Time_Seconds,Median_Processing_Time_Seconds,Minimum_Processing_Time_Seconds,Maximum_Processing_Time_Seconds,Processing_Time_Standard_Deviation,Median_Time_Per_Profile_Milliseconds,Median_Throughput_Profiles_Per_Second,Complete_Recommendations
+dataset_100.csv,100,5,0.02065952,0.020088,0.0173013,0.0245584,0.00267732,0.20088,4978.0964,89
+dataset_500.csv,500,5,0.0987647,0.1016633,0.0836514,0.1083998,0.0103844,0.2033266,4918.1957,445
+dataset_1000.csv,1000,5,0.14233712,0.1434344,0.1339844,0.1464703,0.00507751,0.1434344,6971.8282,891

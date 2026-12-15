@@ -1,0 +1,4 @@
+Dataset,Profiles,Average_Rule_Coverage_Percentage,Minimum_Rule_Coverage_Percentage,Maximum_Rule_Coverage_Percentage,Rule_Coverage_Standard_Deviation,Average_Activated_Rules,Minimum_Activated_Rules,Maximum_Activated_Rules,Successful_Recommendations,Failed_Recommendations,Recommendation_Reliability_Percentage,Recommendations_With_Explanations,Explainability_Coverage_Percentage,Processing_Time_Seconds,Average_Time_Per_Profile_Milliseconds
+dataset_100.csv,100,13.86,0.0,36.11,8.46,4.99,0,13,89,11,89.0,90,90.0,0.065158,0.65158
+dataset_500.csv,500,14.22,0.0,41.67,8.52,5.12,0,15,445,55,89.0,449,89.8,0.357633,0.715267
+dataset_1000.csv,1000,14.36,0.0,44.44,8.79,5.17,0,16,891,109,89.1,903,90.3,0.254522,0.254522

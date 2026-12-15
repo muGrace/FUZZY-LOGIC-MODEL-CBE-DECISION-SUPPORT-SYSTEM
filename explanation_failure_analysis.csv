@@ -1,0 +1,10 @@
+Dataset,Failure_Mode,Count
+dataset_100.csv,Complete explanation,89
+dataset_100.csv,Missing track explanation,10
+dataset_100.csv,Missing track rule,1
+dataset_1000.csv,Complete explanation,891
+dataset_1000.csv,Missing track explanation,97
+dataset_1000.csv,Missing track rule,12
+dataset_500.csv,Complete explanation,445
+dataset_500.csv,Missing track explanation,51
+dataset_500.csv,Missing track rule,4

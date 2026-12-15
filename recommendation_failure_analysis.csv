@@ -1,0 +1,10 @@
+Dataset,Failure_Mode,Count,Percentage
+dataset_100.csv,Successful recommendation,89,89.0
+dataset_100.csv,No pathway recommendation,10,10.0
+dataset_100.csv,Pathway produced but no track,1,1.0
+dataset_500.csv,Successful recommendation,445,89.0
+dataset_500.csv,No pathway recommendation,51,10.2
+dataset_500.csv,Pathway produced but no track,4,0.8
+dataset_1000.csv,Successful recommendation,891,89.1
+dataset_1000.csv,No pathway recommendation,97,9.7
+dataset_1000.csv,Pathway produced but no track,12,1.2

@@ -1,0 +1,4 @@
+Dataset,Profiles,Complete_Explanations,Explainability_Coverage_Percentage,Missing_Explanations
+dataset_100.csv,100,89,89.0,11
+dataset_1000.csv,1000,891,89.1,109
+dataset_500.csv,500,445,89.0,55

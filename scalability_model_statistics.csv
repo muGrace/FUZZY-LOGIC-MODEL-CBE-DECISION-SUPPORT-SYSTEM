@@ -1,0 +1,8 @@
+Statistic,Value
+Empirical_Model,T(n) = a*n + b
+Slope_a_Seconds_Per_Profile,0.0001348585
+Intercept_b_Seconds,0.0164706738
+Coefficient_of_Determination_R_Squared,0.939622
+Predicted_Runtime_2000_Profiles_Seconds,0.286188
+Predicted_Runtime_5000_Profiles_Seconds,0.690763
+Empirical_Complexity_Interpretation,Runtime growth is not strongly linear
