@@ -1,0 +1,5 @@
+Model,Composite_Performance_Score,Overall_Rank
+RIASEC-only Baseline,87.1456,1
+APS-only Baseline,70.6897,2
+Crisp Rule-Based DSS,65.8968,3
+Hierarchical Mamdani Fuzzy DSS,39.8236,4

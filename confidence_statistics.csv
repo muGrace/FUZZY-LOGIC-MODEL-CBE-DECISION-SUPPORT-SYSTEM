@@ -1,0 +1,11 @@
+Statistic,Value
+Total_Original_Profiles,1600.0
+Total_Perturbed_Profiles,3200.0
+Overall_Mean_Pathway_Confidence,64.2533
+Overall_Mean_Track_Confidence,67.1849
+Overall_Mean_Recommendation_Confidence,65.9877
+Overall_Pathway_Stability_Percentage,88.94
+Overall_Track_Stability_Percentage,80.28
+Overall_Complete_Recommendation_Stability_Percentage,80.0
+Mean_Absolute_Overall_Confidence_Change,14.5073
+Perturbation_Percentage,5.0

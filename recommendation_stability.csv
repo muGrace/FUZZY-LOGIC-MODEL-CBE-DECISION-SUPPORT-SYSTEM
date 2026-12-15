@@ -1,0 +1,7 @@
+Dataset,Perturbation_Direction,Perturbation_Percentage,Profiles_Evaluated,Stable_Pathway_Recommendations,Pathway_Stability_Percentage,Stable_Track_Recommendations,Track_Stability_Percentage,Stable_Complete_Recommendations,Complete_Recommendation_Stability_Percentage,Mean_Absolute_Overall_Confidence_Change
+dataset_100.csv,increase,5.0,100,93,93.0,81,81.0,81,81.0,13.675
+dataset_100.csv,decrease,5.0,100,82,82.0,76,76.0,75,75.0,16.406
+dataset_500.csv,increase,5.0,500,447,89.4,406,81.2,405,81.0,13.9924
+dataset_500.csv,decrease,5.0,500,446,89.2,399,79.8,398,79.6,15.7658
+dataset_1000.csv,increase,5.0,1000,897,89.7,816,81.6,813,81.3,13.0498
+dataset_1000.csv,decrease,5.0,1000,881,88.1,791,79.1,788,78.8,15.4864

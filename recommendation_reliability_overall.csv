@@ -1,0 +1,12 @@
+Metric,Value
+Total_Profiles,1600.0
+Valid_Pathway_Recommendations,1442.0
+Overall_Pathway_Reliability_Percentage,90.12
+Valid_Track_Recommendations,1425.0
+Overall_Track_Reliability_Percentage,89.06
+Complete_Recommendations,1425.0
+Overall_Complete_Reliability_Percentage,89.06
+Strict_Complete_Recommendations,1425.0
+Overall_Strict_Reliability_Percentage,89.06
+Failed_Complete_Recommendations,175.0
+Overall_Failure_Rate_Percentage,10.94

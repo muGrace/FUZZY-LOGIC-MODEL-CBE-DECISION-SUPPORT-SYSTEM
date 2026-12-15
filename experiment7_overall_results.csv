@@ -1,0 +1,5 @@
+Model,Profiles,Recommendation_Coverage_Percentage,Reliability_Percentage,Complete_Recommendation_Percentage,Explainability_Percentage,Mean_Confidence_Percentage,Recommendation_Stability_Percentage,Pathway_Stability_Percentage,Track_Stability_Percentage,Mean_Absolute_Confidence_Change,Rule_Utilization_Percentage,Processing_Time_Seconds,Response_Time_Milliseconds_Per_Profile,Peak_Memory_MB,Composite_Performance_Score,Overall_Rank
+RIASEC-only Baseline,533.333333,100.0,83.133333,100.0,100.0,58.435533,99.883333,99.883333,99.883333,2.779,16.6667,0.064948,0.136772,0.179723,87.1456,1
+APS-only Baseline,533.333333,100.0,41.433333,100.0,100.0,48.0197,99.783333,99.783333,99.783333,2.374033,33.3333,0.054687,0.110358,0.179886,70.6897,2
+Crisp Rule-Based DSS,533.333333,100.0,73.2,100.0,100.0,45.8696,95.766667,95.766667,95.766667,2.261167,20.644433,0.171504,0.331658,0.182276,65.8968,3
+Hierarchical Mamdani Fuzzy DSS,533.333333,90.033333,81.733333,89.033333,100.0,65.2636,79.45,88.566667,79.783333,14.729233,14.147233,0.159938,0.300471,0.182437,39.8236,4

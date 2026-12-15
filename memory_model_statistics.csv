@@ -1,0 +1,9 @@
+Statistic,Value
+Empirical_Model,M(n) = a*n + b
+Slope_a_MB_Per_Profile,0.000321074624
+Intercept_b_MB,0.0109412407
+Coefficient_of_Determination_R_Squared,1.0
+Predicted_Peak_Memory_2000_Profiles_MB,0.65309
+Predicted_Peak_Memory_5000_Profiles_MB,1.616314
+Empirical_Complexity_Interpretation,Approximately linear O(n)
+Measurement_Method,Python tracemalloc peak allocated memory

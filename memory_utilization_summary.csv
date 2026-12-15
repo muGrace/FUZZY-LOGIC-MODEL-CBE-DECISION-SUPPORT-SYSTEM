@@ -1,0 +1,4 @@
+Dataset,Profiles,Repetitions,Mean_Current_Memory_MB,Median_Current_Memory_MB,Mean_Peak_Memory_MB,Median_Peak_Memory_MB,Minimum_Peak_Memory_MB,Maximum_Peak_Memory_MB,Peak_Memory_Standard_Deviation_MB,Median_Peak_Memory_Per_Profile_KB,Complete_Recommendations
+dataset_100.csv,100,5,0.00899353,0.00829697,0.04370728,0.04301071,0.04282379,0.04631424,0.00148108,0.44042969,89
+dataset_500.csv,500,5,0.00909595,0.00860596,0.17203693,0.17154694,0.17154694,0.17399693,0.00109567,0.35132812,445
+dataset_1000.csv,1000,5,0.00882721,0.00882721,0.33198547,0.33198547,0.33198547,0.33198547,0.0,0.33995313,891

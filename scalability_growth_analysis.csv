@@ -1,0 +1,4 @@
+Dataset,Profiles,Profile_Growth_Factor,Runtime_Growth_Factor,Scalability_Ratio_Runtime_To_Profile_Growth
+dataset_100.csv,100,1.0,1.0,1.0
+dataset_500.csv,500,5.0,5.0609,1.0122
+dataset_1000.csv,1000,2.0,1.4109,0.7054

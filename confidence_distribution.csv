@@ -1,0 +1,10 @@
+Dataset,Overall_Confidence_Category,Profiles,Percentage
+dataset_100.csv,Low,26,26.0
+dataset_100.csv,Medium,24,24.0
+dataset_100.csv,High,50,50.0
+dataset_1000.csv,Low,179,17.9
+dataset_1000.csv,Medium,293,29.3
+dataset_1000.csv,High,528,52.8
+dataset_500.csv,Low,95,19.0
+dataset_500.csv,Medium,143,28.6
+dataset_500.csv,High,262,52.4
