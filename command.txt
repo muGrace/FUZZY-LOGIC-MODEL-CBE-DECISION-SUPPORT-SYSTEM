@@ -1,0 +1,4 @@
+#Window 1
+rasa run actions
+#window 2
+rasa shell
